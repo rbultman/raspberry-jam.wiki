@@ -4,7 +4,7 @@ Starting from a fresh Raspbian Lite install, run the following:
 
 `sudo apt-get install jackd1`
 
-`wget https://github.com/rbultman/raspberry-jam/blob/master/install_jacktrip.sh`
+`wget https://raw.githubusercontent.com/rbultman/raspberry-jam/master/install_jacktrip.sh`
 
 `chmod +x install_jacktrip.sh`
 
