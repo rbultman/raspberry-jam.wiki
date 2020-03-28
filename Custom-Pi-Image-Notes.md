@@ -6,3 +6,6 @@ Ways to create an image:
 Maybe helpful?
 1. [Shrinking an image](https://medium.com/platformer-blog/creating-a-custom-raspbian-os-image-for-production-3fcb43ff3630)
 2. [Some other notes](https://codebeta.com/creating-a-raspberry-pi-image-81d5768b8a5d) on create a custom image.
+
+Other Notes
+1. [Building and installing](https://www.raspberrypi.org/documentation/linux/kernel/building.md) a custom kernel.
