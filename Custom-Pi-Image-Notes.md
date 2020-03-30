@@ -11,6 +11,7 @@ Other Notes
 1. [Building and installing](https://www.raspberrypi.org/documentation/linux/kernel/building.md) a custom kernel.
 2. [Building an RT kernel for the Pi4B](https://lemariva.com/blog/2019/09/raspberry-pi-4b-preempt-rt-kernel-419y-performance-test)
 3. [RT audio on Linux](https://wiki.linuxaudio.org/wiki/system_configuration#build_your_own_real-time_kernel)
+4. [Using kpartx to mount an image](https://stackoverflow.com/questions/1419489/how-to-mount-one-partition-from-an-image-file-that-contains-multiple-partitions)
 
 Steps
 1. Install Raspbian lite image using imager
