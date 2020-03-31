@@ -1,0 +1,17 @@
+### Hifiberry:
+
+**Analog Input**
+
+[DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)
+
+[DAC+ ADC Pro](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc-pro/)
+
+**Digital Input**
+
+[Digi+ I/O](https://www.hifiberry.com/shop/boards/hifiberry-digi-io/)
+
+[DAC+ DSP](https://www.hifiberry.com/shop/boards/hifiberry-dac-dsp/)
+
+### Fe-Pi:
+
+[Fe-Pi Audio V1](https://fe-pi.com/products/fe-pi-audio-v1)
