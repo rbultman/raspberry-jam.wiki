@@ -32,3 +32,5 @@
 
 ***
 [Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)
+
+[Audio Injector Ultra Soundcard](http://www.audioinjector.net/rpi-ultra)
