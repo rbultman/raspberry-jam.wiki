@@ -27,3 +27,8 @@
 ***
 
 [Pisound](https://blokas.io/pisound/)
+
+### Audio Injector
+
+***
+[Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)
