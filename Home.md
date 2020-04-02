@@ -34,7 +34,7 @@ Before we start Jack, you can run alsamixer to see what controls are available t
 
 `alsamixer`
 
-Within alsamixer you can adjust parameters of the soundcard such as levels, routing and other options.  As an example, for the Fe-Pi there is a switch for the input to come from either the headset mic or line in.  If you are trying to use the mic and the input is set to line in your friend won't hear anything.  Alsamixer can be run and adjusted at any point, even after the connection is made.
+Within alsamixer you can adjust parameters of the soundcard such as levels, routing and other options.  As an example, for the Fe-Pi there is a switch for the input to come from either the headset MIC or LINE IN.  If you are trying to use the MIC and the input is set to LINE IN your friend won't hear anything.  Alsamixer can be run and adjusted at any point, even after the connection is made.
 
 Now we are ready to start Jack, it is configured with command line switches as it is started, an example command would be:
 
