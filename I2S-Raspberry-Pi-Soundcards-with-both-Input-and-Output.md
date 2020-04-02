@@ -1,4 +1,4 @@
-|                        | Analog I/O | Balanced I/O | Digital I/O | Headset/Electret Mic In | Onboard Mic | Physical Volume Controls | Tested with Raspberry-Jam | Notes |
+|                        | Analog I/O | Balanced I/O | Digital I/O | Headset/ Electret Mic In | Onboard Mic | Physical Volume Controls | Tested with Raspberry-Jam | Notes |
 |------------------------|------------|--------------|-------------|-------------------------|-------------|--------------------------|---------------------------|-------|
 | [Fe-Pi Audio V1](https://fe-pi.com/products/fe-pi-audio-v1)                 |      X     |              |             |            X            |             |                          |             X             |       |
 | [Hifiberry DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)     |      X     |      X*      |             |                         |             |                          |             X             |   *Balanced I/O is on a header    |
