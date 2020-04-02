@@ -1,36 +1,11 @@
-### Hifiberry:
+|                        | Analog I/O | Balanced I/O | Digital I/O | Headset/Electret Mic In | Onboard Mic | Physical Volume Controls | Tested with Raspberry-Jam | Notes |
+|------------------------|------------|--------------|-------------|-------------------------|-------------|--------------------------|---------------------------|-------|
+| [Fe-Pi Audio V1](https://fe-pi.com/products/fe-pi-audio-v1)                 |      X     |              |             |            X            |             |                          |             X             |       |
+| [DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)     |      X     |      X*      |             |                         |             |                          |             X             |   *Balanced I/O is on a header    |
+| [DAC+ ADC Pro](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc-pro/) |      X     |      X*      |             |            X            |             |                          |                           |    *Balanced I/O is on a header    |
+| [Digi+ I/O](https://www.hifiberry.com/shop/boards/hifiberry-digi-io/)   |            |              |      X      |                         |             |                          |                           |       |
+| [DAC+ DSP](https://www.hifiberry.com/shop/boards/hifiberry-dac-dsp/)     |            |              |      X      |                         |             |                          |                           |       |
+| [Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)  |      X     |              |             |                         |      X      |             X            |                           |       |
+| [Audio Injector Ultra Soundcard](http://www.audioinjector.net/rpi-ultra)  |      X     |       X      |             |                         |             |                          |                           |       |
+| [Pisound](https://blokas.io/pisound/)         |      X     |              |             |            X            |             |             X            |                           |       |
 
-***
-
-[Hifiberry Guide on selecting a card with input](https://www.hifiberry.com/docs/hardware/comparison-of-hifiberry-cards-for-audio-recording/)
-
-**Analog Input**
-
-[DAC+ ADC](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc/)
-
-[DAC+ ADC Pro](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc-pro/)
-
-**Digital Input**
-
-[Digi+ I/O](https://www.hifiberry.com/shop/boards/hifiberry-digi-io/)
-
-[DAC+ DSP](https://www.hifiberry.com/shop/boards/hifiberry-dac-dsp/)
-
-### Fe-Pi:
-
-***
-
-[Fe-Pi Audio V1](https://fe-pi.com/products/fe-pi-audio-v1)
-
-### Blokas
-
-***
-
-[Pisound](https://blokas.io/pisound/)
-
-### Audio Injector
-
-***
-[Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)
-
-[Audio Injector Ultra Soundcard](http://www.audioinjector.net/rpi-ultra)
