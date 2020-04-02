@@ -14,5 +14,5 @@ Starting from a fresh [Raspbian Lite install](https://www.raspberrypi.org/downlo
 
 `sh install_jacktrip.sh`
 
-The result of these commands will be a system that is ready to attempt a connection, using the standard kernel.  Performance can be improved by building a realtime kernel.  Our intent is to eventually host an SD card image that is already prepared with the realtime kernel, in the meantime the standard kernel will function or building the real-time kernel can be attempted.
+The result of these commands will be a system that is ready to attempt a connection, using the standard kernel.  Performance can be improved by building a realtime kernel.  Our intent is to eventually host an SD card image that is already prepared with the realtime kernel, in the meantime the standard kernel will function or building the real-time kernel can be attempted (some notes on that process can be found [here](https://github.com/rbultman/raspberry-jam/wiki/Custom-Pi-Image-Notes)).
 
