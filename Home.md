@@ -4,7 +4,7 @@ Raspberry Jam is intended to be a dedicated hardware device for connecting music
 The minimum requirements to assemble a Raspberry Jam are:
 * A Raspberry Pi (and necessary accessories, such as an SD card and power supply) and a soundcard.  
 * A soundcard that connects to the Pi via the 40 pin GPIO header is preferred but not required, but at least 1 input and 1 output on the card are required (a list of suggested cards can be found [here](https://github.com/rbultman/raspberry-jam/wiki/I2S-Raspberry-Pi-Soundcards-with-both-Input-and-Output)).  
-* A USB device can be used, but performance (ie latency) will suffer.  
+* A USB soundcard can be used, but performance (ie latency) will suffer.  
 * The Raspberry Pi 4 has been the version most tested, but other versions of the Pi should also work.    
 * An internet connection is also required. A wired connection is highly recommended.
 
@@ -56,7 +56,7 @@ Starting jacktrip as a server is simple:
 
 `jacktrip -s -n 1`
 
-In order for clients to connect to the server, you will need to know the public IP address of the participant running jacktrip as a server (also remember they need to have port forwarding enabled).  One way find this is to google 'IP' from a device on the same network and google will tell you your public IP.  With that a client would start jacktrip with
+The -n switch is the number of channels transmitted.  A setting of 1 will be the fastest, but the number of channels can be increased at the expense of latency.  In order for clients to connect to the server, you will need to know the public IP address of the participant running jacktrip as a server (also remember they need to have port forwarding enabled).  One way find this is to google 'IP' from a device on the same network and google will tell you your public IP.  With that a client would start jacktrip with
 
 `jacktrip -c XXX.XXX.XXX.XXX -n 1`
 
