@@ -31,6 +31,6 @@ Run the following command to edit the file.
 
 Reboot the Raspberry Pi.
 
-Update the kernel to fix a bug preventing LINE-IN:
+Update the kernel to fix a bug preventing LINE-IN (this step is not necessary is if using the Raspberry-Jam image):
 
 `sudo rpi-update`
