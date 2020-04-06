@@ -66,7 +66,37 @@ The second participant would connect with:
 
 The -o switch is the port offset, any number of additional participants can be added by increasing the port offset, -o 20, -o 30, etc.
 
-Once all of the participants are connected, the participant acting as the server should be able to hear all the participants (if everyone's audio is properly setup, routed, etc).  Next the participant acting as the server needs to route the other participants audio to each other.  This is done with the jack_connect command.  In order to see the available endpoints and how they are connected run:
+Once all of the participants are connected, the participant acting as the server should be able to hear all the participants (if everyone's audio is properly setup, routed, etc).  Next the participant acting as the server needs to route the other participants audio to each other.  This is done with the `jack_connect command`.  In order to see the available endpoints and how they are connected run:
 
 `jack_lsp -c`
+
+In the case of a 3-way connection you should see something like this:
+
+```
+pi@raspberry-jam:~ $ jack_lsp -c
+system:capture_1
+   :send_1
+   -01:send_1
+system:capture_2
+system:playback_1
+   :receive_1
+   -01:receive_1
+system:playback_2
+:send_1
+   system:capture_1
+:receive_1
+   system:playback_1
+-01:send_1
+   system:capture_1
+-01:receive_1
+   system:playback_1
+```
+To connect the audio from the 2 clients in this example, the participant acting as the server would run
+
+`jack_connect -- -01:receive_1 :send_1`
+
+`jack_connect -- -01:send_1 :receive_1`
+
+If that is successful then all 3 participants should hear one another.
+
 
