@@ -10,6 +10,8 @@ The minimum requirements to assemble a Raspberry Jam are:
 
 This tutorial assumes a basic knowledge of working with a Raspberry Pi, such as how to load an SD card image onto an SD card, etc.  If you are completely unfamiliar with a Raspberry Pi there are many resources available on how to get started.
 
+We now had an SD card image that includes the realtime kernel for the Pi 3 and Pi 4 located [here](https://github.com/rbultman/raspberry-jam/releases)
+
 Starting from a fresh [Raspbian Lite install](https://www.raspberrypi.org/downloads/raspbian/), install your soundcard per the instructions from the manufacturer and then run the following:
 
 `sudo apt-get install jackd1`
