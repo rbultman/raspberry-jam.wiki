@@ -10,19 +10,9 @@ The minimum requirements to assemble a Raspberry Jam are:
 
 This tutorial assumes a basic knowledge of working with a Raspberry Pi, such as how to load an SD card image onto an SD card, etc.  If you are completely unfamiliar with a Raspberry Pi there are many resources available on how to get started.
 
-We now had an SD card image that includes the realtime kernel for the Pi 3 and Pi 4 located [here](https://github.com/rbultman/raspberry-jam/releases)
+We now had an SD card image that includes the realtime kernel for the Pi 3 and Pi 4, and the software necessary for Raspberry Jam.  The image is located [here](https://github.com/rbultman/raspberry-jam/releases).  If you would prefer to recreate your own image starting with a stock Raspbian image, notes on how to do that can be found [here](https://github.com/rbultman/raspberry-jam/wiki/Starting-from-scratch)
 
-Starting from a fresh [Raspbian Lite install](https://www.raspberrypi.org/downloads/raspbian/), install your soundcard per the instructions from the manufacturer and then run the following:
-
-`sudo apt-get install jackd1`
-
-`wget https://raw.githubusercontent.com/rbultman/raspberry-jam/master/install_jacktrip.sh`
-
-`chmod +x install_jacktrip.sh`
-
-`sh install_jacktrip.sh`
-
-The result of these commands will be a system that is ready to attempt a connection, using the standard kernel.  Performance can be improved by building a realtime kernel.  Our intent is to eventually host an SD card image that is already prepared with the realtime kernel, in the meantime the standard kernel will function or building the real-time kernel can be attempted (some notes on that process can be found [here](https://github.com/rbultman/raspberry-jam/wiki/Custom-Pi-Image-Notes)).
+Once you have the image up and running, install your soundcard per the instructions from the manufacturer (which will most likely involve editing /boot/config.txt).
 
 Raspberry Jam is dependent on 2 key pieces of software Jack and JackTrip.  Jack is... well I'll just quote the website " It provides a basic infrastructure for audio applications to communicate with each other and with audio hardware."  JackTrip is the software than makes connections via Jack over the internet.  In a JackTrip connection one participant starts JackTrip as a server and the other participants connect to that user as clients.  In order to achieve a connection there is one other bit of prepwork that whomever is going to be the server needs to do, and that is to enable port forwarding on their home router to forward a UDP port range starting at port 4464 to the local IP address of the Raspberry Jam.  The port range to be opened depends on how many participants plan to connect.  The default port offset is 10, so client 1 would connect on 4464, client 2 on 4474, and so on.  So when you enable port forwarding, enable a range to cover the number of clients you are likely to connect with.  In the long run we would love to eliminate the need to enable port forwarding, but for now it is a necessary step.
 
@@ -76,4 +66,7 @@ The second participant would connect with:
 
 The -o switch is the port offset, any number of additional participants can be added by increasing the port offset, -o 20, -o 30, etc.
 
+Once all of the participants are connected, the participant acting as the server should be able to hear all the participants (if everyone's audio is properly setup, routed, etc).  Next the participant acting as the server needs to route the other participants audio to each other.  This is done with the jack_connect command.  In order to see the available endpoints and how they are connected run:
+
+`jack_lsp -c`
 
