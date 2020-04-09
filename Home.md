@@ -1,5 +1,7 @@
 Welcome to the raspberry-jam wiki!
 
+![Raspberry Jam](https://github.com/rbultman/raspberry-jam/blob/master/Raspberry%20Jam.png)
+
 Raspberry Jam is intended to be a dedicated hardware device for connecting musicians together with low latency for collaboration online.  
 The minimum requirements to assemble a Raspberry Jam are:
 * A Raspberry Pi (and necessary accessories, such as an SD card and power supply) and a soundcard.  
