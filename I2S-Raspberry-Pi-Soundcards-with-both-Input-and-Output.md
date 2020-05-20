@@ -5,8 +5,8 @@
 | [Hifiberry DAC+ ADC Pro](https://www.hifiberry.com/shop/boards/hifiberry-dac-adc-pro/) |      X     |      X*      |             |            X            |             |                          |                           |    <sub>*Balanced I/O is on a header</sub>    |
 | [Hifiberry Digi+ I/O](https://www.hifiberry.com/shop/boards/hifiberry-digi-io/)   |            |              |      X      |                         |             |                          |                           |       |
 | [Hifiberry DAC+ DSP](https://www.hifiberry.com/shop/boards/hifiberry-dac-dsp/)     |            |              |      X      |                         |             |                          |                           |       |
-| [Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)  |      X     |              |             |                         |      X      |             X            |                           |       |
-| [Audio Injector Ultra Soundcard](http://www.audioinjector.net/rpi-ultra)  |      X     |       X      |             |                         |             |                          |            X              |       |
+| [Audio Injector Stereo](http://www.audioinjector.net/rpi-hat)  |      X     |              |             |                         |      X      |             X            |             X             |       |
+| [Audio Injector Ultra Soundcard](http://www.audioinjector.net/rpi-ultra)  |      X     |       X      |             |                         |             |                          |                           |       |
 | [Blokas Pisound](https://blokas.io/pisound/)         |      X     |              |             |            X            |             |             X            |                           |       |
 
 ###  <a name="fe-pi"></a>Notes for using Fe-Pi
