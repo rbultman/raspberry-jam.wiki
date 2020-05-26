@@ -34,7 +34,7 @@ Now we are ready to start Jack, it is configured with command line switches as i
 
 `jackd -P70 -dalsa -dhw:SOUNDCARD -r44100 -p128 -n2 -s -S &`
 
-The reason I say this is an example command, is that some of the switches may change depending on your setup.  First off you'd substitute SOUNDCARD with the actual name you previously discovered, but the rate (-r) period (-p) and number of periods (-n) may also need adjustment.  
+The reason I say this is an example command, is that some of the switches may change depending on your setup.  First off you'd substitute SOUNDCARD with the actual name you previously discovered, but the rate (-r) period (-p) and number of periods (-n) may also need adjustment.  Note:  jackd defaults to hardware device 0, so if you have disabled the onboard audio (which is done by default on the Raspberry-Jam image, and you only have a single soundcard and it is listed as device 0, you don't need to include the -dhw switch at all, jackd will default to using your soundcard).  
 
 The rate is the audio sample rate, and this needs to match between all participants.  The rate I used here is 44.1kHz, which is CD quality.  The rate can be increased to 48000 or 96000, etc, a higher sample rate will reduce latency while at the same time increasing bandwidth requirements.  
 
