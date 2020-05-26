@@ -8,7 +8,7 @@ This is essentially what Jamlink did, your server connected to HQ, and became as
 
 ## Automated Config Tuning
 
-Once the idea of having the client phone home is in place, a variety of other things become possible that could take the bourdon of managing the technology off of the end users.  For example, if the client starts jacktrip in loopback mode at boot time, a server could conceivably connect and take measurements that could then be used to choose an optimal set of config parameters to minimize latency.  Once calculated, those parameters could then be handed down to the client along with peering information and the client can tear down the loopback and start one or more point-to-point peering connections.
+Once the idea of having the client phone home is in place, a variety of other things become possible that could take the burden of managing the technology off of the end users.  For example, if the client starts jacktrip in loopback mode at boot time, a server could conceivably connect and take measurements that could then be used to choose an optimal set of config parameters to minimize latency.  Once calculated, those parameters could then be handed down to the client along with peering information and the client can tear down the loopback and start one or more point-to-point peering connections.
 
 ## Updates and Changes
 
