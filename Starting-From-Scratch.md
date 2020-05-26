@@ -1,5 +1,3 @@
-Starting from scratch
-
 Starting from a fresh [Raspbian Lite install](https://www.raspberrypi.org/downloads/raspbian/), install your soundcard per the instructions from the manufacturer and then run the following:
 
 `sudo apt-get install jackd1`
