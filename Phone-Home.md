@@ -1,4 +1,4 @@
-The basic idea here is that an RJ box could boot up and immediately connect to a server that hands down configuration, peering information, and could perhaps even provide a remote channel in for remote help.  This page will flesh out some of these ideas for discussion and development.
+The basic idea here is that a Raspberry-Jam box could boot up and immediately connect to a server that hands down configuration, peering information, and could perhaps even provide a remote channel in for remote help.  This page will flesh out some of these ideas for discussion and development.
 
 ## Basic Configuration
 
