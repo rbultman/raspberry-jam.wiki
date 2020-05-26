@@ -9,7 +9,7 @@ I recently came across a similar bundle being sold out of Europe for the ELK Aud
 
 ## Phone Home
 
-One way to lower the barriers to entry is to have the units connect to a central server at boot time.  This could serve a number of different purposes, and is a rich enough topic to warrant its own page.
+One way to lower the barriers to entry is to have the units connect to a central server at boot time.  This could serve a number of different purposes, and is a rich enough topic to warrant [its own page](https://github.com/rbultman/raspberry-jam/wiki/Phone-Home).
 
 ## Config Guide
 
