@@ -12,7 +12,7 @@ The minimum requirements to assemble a Raspberry Jam are:
 
 This tutorial assumes a basic knowledge of working with a Raspberry Pi, such as how to load an SD card image onto an SD card, etc.  If you are completely unfamiliar with a Raspberry Pi there are many resources available on how to get started.
 
-We now had an SD card image that includes the realtime kernel for the Pi 3 and Pi 4, and the software necessary for Raspberry Jam.  The image is located [here](https://github.com/rbultman/raspberry-jam/releases).  If you would prefer to recreate your own image starting with a stock Raspbian image, notes on how to do that can be found [here](https://github.com/rbultman/raspberry-jam/wiki/Starting-from-scratch)
+We now have an SD card image that includes the realtime kernel for the Pi 3 and Pi 4, and the software necessary for Raspberry Jam.  The image is located [here](https://github.com/rbultman/raspberry-jam/releases).  If you would prefer to recreate your own image starting with a stock Raspbian image, notes on how to do that can be found [here](https://github.com/rbultman/raspberry-jam/wiki/Starting-from-scratch)
 
 Once you have the image up and running, install your soundcard per the instructions from the manufacturer (which will most likely involve editing /boot/config.txt).
 
