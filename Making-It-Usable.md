@@ -14,3 +14,9 @@ Once we have a stable/optimal configuration, a novice-level step-by-step guide w
 ## Phone Home
 
 One way to lower the barriers to entry is to have the units connect to a central server at boot time.  This could serve a number of different purposes, and is a rich enough topic to warrant [its own page](https://github.com/rbultman/raspberry-jam/wiki/Phone-Home).
+
+## Web Configuration Options
+
+Two ideas here:  First, each unit could include a web UI for local user interaction.  It's also conceivable that a simple http(s) responder could be used to provide controls and/or status or notifications, and perhaps provide access to controls to the trusted server.
+
+Second, the client could pull web content from peer units it connects to, either for control or for social purposes, e.g., photos/avatars/bios for each user.
