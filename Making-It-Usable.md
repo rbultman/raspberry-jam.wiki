@@ -11,6 +11,11 @@ I recently came across a similar bundle being sold out of Europe for the ELK Aud
 
 Once we have a stable/optimal configuration, a novice-level step-by-step guide would be useful, as we already have folks who are buying hardware and do not yet have a working client because there are just too many things to learn in order to get rolling with jacktrip.
 
+## Opening Router Ports
+
+Inbound connections would need to be opened up on the user's home router, which we may simply need to document.
+It may be worth seeing if some of the VOIP methodology applies here.  (STUN/TURN/ICE?)
+
 ## Phone Home
 
 One way to lower the barriers to entry is to have the units connect to a central server at boot time.  This could serve a number of different purposes, and is a rich enough topic to warrant [its own page](https://github.com/rbultman/raspberry-jam/wiki/Phone-Home).
