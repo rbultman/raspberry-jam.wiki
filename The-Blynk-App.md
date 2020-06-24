@@ -22,11 +22,12 @@ Get the raspberry-jam repo onto the pi either with git or wget.
 
 Using git:
 ```
-
+git clone https://github.com/rbultman/raspberry-jam
 ```
 
 Using wget:
 ```
+wget https://github.com/rbultman/raspberry-jam/archive/develop.zip
 ```
 
 ### Building
