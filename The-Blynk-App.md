@@ -28,6 +28,13 @@ git clone https://github.com/rbultman/raspberry-jam
 Using wget:
 ```
 wget https://github.com/rbultman/raspberry-jam/archive/develop.zip
+unzip develop.zip
+mv raspberry-jam-develop raspberry-jam
+```
+
+Copy the necessary files:
+```
+cp raspberry-jam/blynk-app/* blynk-library/linux/
 ```
 
 ### Building
