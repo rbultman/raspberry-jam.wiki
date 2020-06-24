@@ -1,7 +1,9 @@
 ### Blynk App
-This program runs on a Raspberry Pi and can be used to control a jam session via a [Blynk](https://blynk.io/) app.  This program connects to the Blynk server
+This program runs on a Raspberry Pi and can be used to control a jam session via a [Blynk](https://blynk.io/) app.  This program connects to the Blynk server and communicates with the Blynk app on your smart phone.
 
-You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directy connected to it in order to use the Blynk app.
+Note that although the Blynk app itself is free, in order to run the Blynk project you will need to spend around $6.  Blynk uses the concept of "energy".  You get a certain amount of energy for free when you download the app.  Each UI element that you add to you project uses up a certain amount of this energy.  As the UI that you create for your project gets more complex, you will use up your free energy and will need to buy more.  The additional energy needed to run the Blynk project will cost around $6.
+
+You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directly connected to it in order to use the Blynk app.
 
 ### Installing the Blynk Library
 First, install the Blynk library on the pi. This can be done either using git or wget on the pi.
@@ -38,10 +40,20 @@ cp raspberry-jam/blynk-app/* blynk-library/linux/
 ```
 
 ### Building
-- Download the Blynk libraries
-- Move the files to the pi
-- Make
-- Run
+To build the application:
+```
+cd blynk-library/linux/
+make clean all target=raspberry
+```
+
+If the build completes successfully, you will see the blynk binary.
+
+### Installing the Blynk App
+Download the Blynk app from your smart phone app store.
+
+### Get the Blynk project.
+A Blynk project is shared with others via a QR code.  The QR code for this Blynk project is:
+![](https://github.com/rbultman/raspberry-jam/blob/develop/blynk-app/clone_193242721.png)
 
 ### Address Book
 An example address book is included in this repo.  The format of the file is 
