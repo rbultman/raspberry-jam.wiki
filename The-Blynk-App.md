@@ -82,3 +82,6 @@ address book, just include dummy lines.
 When the progam starts, the users.csv file is read and it its contents are
 used to populate the address book drop-down in the Blynk app.
 
+Currently all users in a "jam" must use the same address book having the same names in the same order.  Currently the file must be edited manually on the pi using nano or vi, or transferred to a PC using scp or winscp and edited there.
+
+
