@@ -55,6 +55,17 @@ Download the Blynk app from your smart phone app store.
 A Blynk project is shared with others via a QR code.  The QR code for this Blynk project is:
 ![](https://github.com/rbultman/raspberry-jam/blob/develop/blynk-app/clone_193242721.png)
 
+Once the project is installed, go to the project settings page and email the project auth token to yourself.  You will need this to run the program on the pi.
+
+### Running the Program
+On the pi:
+```
+cd ~/blynk-library/linux/
+./blynk --token=<your token here>
+```
+
+Run the project in the Blynk app by pressing the "play button", the sideways triangle in the top menu bar.
+
 ### Address Book
 An example address book is included in this repo.  The format of the file is 
 important.  The first line of the file is a header to illustrate how each
