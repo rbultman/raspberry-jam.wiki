@@ -3,19 +3,30 @@ This program runs on a Raspberry Pi and can be used to control a jam session via
 
 You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directy connected to it in order to use the Blynk app.
 
-### Installing
-First, install the Blynk library on the pi. This can be done either using git or wget on the pi.  
+### Installing the Blynk Library
+First, install the Blynk library on the pi. This can be done either using git or wget on the pi.
 
 Using git:
 ```
 git clone https://github.com/blynkkk/blynk-library
-cd blynk-library/linux
 ```
 Using wget:
 ```
 wget https://github.com/blynkkk/blynk-library/archive/master.zip
 unzip master.zip
-cd blynk-library-master/linux
+mv blynk-library-master blynk-library
+```
+
+### Installing the Program
+Get the raspberry-jam repo onto the pi either with git or wget.
+
+Using git:
+```
+
+```
+
+Using wget:
+```
 ```
 
 ### Building
