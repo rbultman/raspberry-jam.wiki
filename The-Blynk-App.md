@@ -19,6 +19,12 @@ unzip master.zip
 mv blynk-library-master blynk-library
 ```
 
+### Installing Other Dependencies
+The following dependencies must also be installed:
+```
+sudo apt-get install wiringpi libecasoundc-dev
+```
+
 ### Installing the Program
 Get the raspberry-jam repo onto the pi either with git or wget.
 
