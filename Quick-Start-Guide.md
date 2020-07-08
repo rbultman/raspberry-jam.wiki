@@ -46,5 +46,6 @@ These instructions are limited to the quickest/simplest way to get started with 
 
 ### Setup Blynk
 * The app used to control Raspberry Jam is based on the [Blynk](blynk.io) platform.  You will need to download/install the Blynk app on a mobile device from the Apple/Google play store and create a Blynk account.
+* From your mobile device, click [here](https://github.com/rbultman/raspberry-jam/raw/develop/documentation/RaspberryJamBlynkCloneImage.png) and save the image to your device.
 ![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%201.jpg)
 
