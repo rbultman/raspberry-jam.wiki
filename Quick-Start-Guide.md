@@ -31,9 +31,6 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Connect headphones and any other necessary audio connections (line-in/line out for example, if not using onboard mic)
 * Connect power supply to the Pi
 
-### Setup Blynk
-* The app used to control Raspberry Jam is based on the [Blynk](blynk.io) platform.  You will need to download/install the Blynk app on a mobile device from the Apple/Google play store and create a Blynk account.
-
 ### Configure
 * Power up your Raspberry Jam and allow about 30 seconds for it to boot up.
 * From a device on the same network as your Pi, navigate to [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
@@ -41,3 +38,12 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Paste your Blynk token in the appropriate field
 * Select your soundcard from the drop down menu
 * Click the submit button
+
+### Enable Port Forwarding
+* All peers, _except for one_, need to setup port forwarding.  A single peer can always act as a 'client' and avoid port forwarding.  If there is a user in your group that isn't particularly tech savy, they would make a good candidate to always act as a 'client' and avoid port forwarding.
+* Setup port forwarding on a range of ports from 4464-5000 to the local IP address of the Pi on your home router.  You can find the IP address your Pi at [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
+* Specific instructions on how to do this vary by router, and the plan is to eventually eliminate this step completely.  In the meantime unfortunately, users that will be acting as 'servers' will need to investigate how to set this up on their router.
+
+### Setup Blynk
+* The app used to control Raspberry Jam is based on the [Blynk](blynk.io) platform.  You will need to download/install the Blynk app on a mobile device from the Apple/Google play store and create a Blynk account.
+
