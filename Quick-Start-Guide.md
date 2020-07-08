@@ -43,7 +43,7 @@ These instructions are limited to the quickest/simplest way to get started with 
 * You should see your Pi listed, click the link under location.  This should bring you to the Raspberry Jam Configurator website.
 * Paste your Blynk token in the appropriate field
 * Select your soundcard from the drop down menu
-* Click the submit button
+* Click the 'Save' button
 
 ### Enable Port Forwarding
 * All peers, _except for one_, need to setup port forwarding.  A single peer can always act as a 'client' and avoid port forwarding.  If there is a user in your group that isn't particularly tech savy, they would make a good candidate to always act as a 'client' and avoid port forwarding.
