@@ -31,6 +31,12 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Connect headphones and any other necessary audio connections (line-in/line out for example, if not using onboard mic)
 * Connect power supply to the Pi
 
+### Setup Blynk
+* The app used to control Raspberry Jam is based on the [Blynk](blynk.io) platform.  You will need to download/install the Blynk app on a mobile device from the Apple/Google play store and create a Blynk account.
+* From your mobile device, click [here](https://github.com/rbultman/raspberry-jam/raw/develop/documentation/RaspberryJamBlynkCloneImage.png) and save the image to your device.
+* From the Blynk app, complete the following steps:
+![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%201.jpg)
+
 ### Configure
 * Power up your Raspberry Jam and allow about 30 seconds for it to boot up.
 * From a device on the same network as your Pi, navigate to [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
@@ -44,9 +50,4 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Setup port forwarding on a range of ports from 4464-5000 to the local IP address of the Pi on your home router.  You can find the IP address your Pi at [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
 * Specific instructions on how to do this vary by router, and the plan is to eventually eliminate this step completely.  In the meantime unfortunately, users that will be acting as 'servers' will need to investigate how to set this up on their router.
 
-### Setup Blynk
-* The app used to control Raspberry Jam is based on the [Blynk](blynk.io) platform.  You will need to download/install the Blynk app on a mobile device from the Apple/Google play store and create a Blynk account.
-* From your mobile device, click [here](https://github.com/rbultman/raspberry-jam/raw/develop/documentation/RaspberryJamBlynkCloneImage.png) and save the image to your device.
-* From the Blynk app, complete the following steps:
-![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%201.jpg)
 
