@@ -14,7 +14,7 @@ Once you have downloaded your SD card image you need to extract it using a progr
 
 To extract from the command line, you can type the following into a Terminal window, placing X with version you downloaded:
 
-gunzip retropie-4.X.X-rpi2_rpi3.img.gz
+gunzip .img.gz
 
 ### Install
 To install the Raspberry Jam SD image on your MicroSD card. (You may need a MicroSD card reader to plug it into your computer)
