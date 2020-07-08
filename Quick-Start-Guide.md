@@ -9,6 +9,8 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Ethernet cable for connection to your router (Wifi is not an option)
 
 ## Installation
+### Download
+Download the latest Raspberry Jam SD card image from [here](https://github.com/rbultman/raspberry-jam/releases)
 ### Extract
 Once you have downloaded your SD card image you need to extract it using a program such as 7-Zip. You will extract the downloaded .gz file and the extracted file will be a .img file.
 
