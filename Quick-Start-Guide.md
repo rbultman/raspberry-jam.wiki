@@ -82,4 +82,7 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Latency can be adjusted at any point during a session, and will restart the connection
 * Whenever a connection is restarted, the Audio Route button will need to be toggled again to re-establish the audio routing.
 
+<img src="https://github.com/rbultman/raspberry-jam/blob/develop/documentation/Screenshot_20200709-072933_Blynk.jpg" width="480">
+
+
 
