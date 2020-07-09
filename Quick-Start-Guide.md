@@ -36,6 +36,7 @@ These instructions are limited to the quickest/simplest way to get started with 
 * From your mobile device, click [here](https://github.com/rbultman/raspberry-jam/raw/develop/documentation/RaspberryJamBlynkCloneImage.png) and save the image to your device.
 * From the Blynk app, complete the following steps:
 ![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%201.jpg)
+![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%202.jpg)
 
 ### Configure
 * Power up your Raspberry Jam and allow about 30 seconds for it to boot up.
