@@ -73,5 +73,6 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Jam away!
 * To save the session for future use, press the save session, enter a name for the session in the text box and press enter.
 * To load a saved session, select it from the Load Session selection box. 
+* If you need to disconnect from a peer, you can do so by pressing and holding the Start/Restart button
 
 
