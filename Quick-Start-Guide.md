@@ -55,4 +55,23 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Setup port forwarding on a range of ports from 4464-5000 to the local IP address of the Pi on your home router.  You can find the IP address your Pi at [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
 * Specific instructions on how to do this vary by router, and the plan is to eventually eliminate this step completely.  In the meantime unfortunately, users that will be acting as 'servers' will need to investigate how to set this up on their router.
 
+### Connect With Your Peers
+* The app currently supports 3 connections for a total of 4 peers in a session
+* Each connection will be between a 'server' and a 'client'
+* Lets start with a simple 2 way connection.  
+* First decide on a sample rate and select the sample rate from the drop down menu.  Both peers must set the same sample rate.
+* Press the edit button for Connection 0.
+* In the left text box, enter the name of the peer you are connecting with and press enter
+* In the right text box, enter the public IP address of your peer (they should have this information from the Configure step, if not it can be found at [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)).  Add a colon ( : ) after the IP address and enter a port offset (each connection requires a unique port), in this case since we only have a single connection we will use 0.  An example entry would be 127.0.0.1:0.  Press enter when the information is correct.
+* Press the edit button for Connection 0 since we are finished editing the connection.
+* Decide with your peer who will be the 'server' and who will be the 'client', set the Role button for Connection 0 accordingly.
+* With the connection all setup, both peers can press the Start button for Connection 0.
+* When the connection is established you should hear audio from your peer.  If you do not, verify that the Input and Output level sliders are set appropriately.  If you are using stereo headphones connected directly to your soundcard you will initially hear your peer in only the left channel.
+* Once both peers can hear one another, you may need to adjust the Latency setting.  It can be lowered to reduce latency, which may introduce audio artifacts, or increased to reduce audio artifacts.  Each peer can adjust Latency independently to achieve the desired Latency/Audio quality.
+* Once the quality is good, each peer can press the Audio Route button, this will enable the gain control for each of the 3 peers, route the audio to both stereo channels on the soundcard, and allow you to hear your own local audio and control the level with the Monitor Gain slider.
+*Adjust the levels of yourself and your peer(s) to comfortable levels
+* Jam away!
+* To save the session for future use, press the save session, enter a name for the session in the text box and press enter.
+* To load a saved session, select it from the Load Session selection box. 
+
 
