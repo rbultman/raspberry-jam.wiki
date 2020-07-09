@@ -65,7 +65,7 @@ These instructions are limited to the quickest/simplest way to get started with 
 * In the right text box, enter the public IP address of your peer (they should have this information from the Configure step, if not it can be found at [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)).  Add a colon ( : ) after the IP address and enter a port offset (each connection requires a unique port), in this case since we only have a single connection we will use 0.  An example entry would be 127.0.0.1:0.  Press enter when the information is correct.
 * Press the edit button for Connection 0 since we are finished editing the connection.
 * Decide with your peer who will be the 'server' and who will be the 'client', set the Role button for Connection 0 accordingly.
-* At the bottom of the screen, use the Input Select box to select whether you are using the Mic of Line input on the soundcard for your audio source.
+* At the bottom of the screen, use the Input Select box to select whether you are using the Mic or Line input on the soundcard for your audio source.
 * With the connection all setup, both peers can press the Start button for Connection 0.
 * When the connection is established you should hear audio from your peer.  If you do not, verify that the Input and Output level sliders are set appropriately.  If you are using stereo headphones connected directly to your soundcard you will initially hear your peer in only the left channel.
 * Once both peers can hear one another, you may need to adjust the Latency setting.  It can be lowered to reduce latency, which may introduce audio artifacts, or increased to reduce audio artifacts.  Each peer can adjust Latency independently to achieve the desired Latency/Audio quality.
