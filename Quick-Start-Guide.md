@@ -38,13 +38,17 @@ These instructions are limited to the quickest/simplest way to get started with 
 ![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%201.jpg)
 ![](https://github.com/rbultman/raspberry-jam/blob/develop/documentation/blynk%20slide%202.jpg)
 
+* You should get an email from Blynk containing an Auth Token for the project.  Copy the Auth Token for use in the next section.
+
 ### Configure
 * Power up your Raspberry Jam and allow about 30 seconds for it to boot up.
 * From a device on the same network as your Pi, navigate to [http://raspberryjam.herokuapp.com/](http://raspberryjam.herokuapp.com/)
+* Take note of your public IP address at the top of the page, any peers connecting to you as a client will need your public IP address.
 * You should see your Pi listed, click the link under location.  This should bring you to the Raspberry Jam Configurator website.
-* Paste your Blynk token in the appropriate field
+* Paste your Blynk Auth Token in the appropriate field
 * Select your soundcard from the drop down menu
 * Click the 'Save' button
+* The Pi will reboot, and afterwards the Blynk app should indicate a connection and the app should be ready to use.
 
 ### Enable Port Forwarding
 * All peers, _except for one_, need to setup port forwarding.  A single peer can always act as a 'client' and avoid port forwarding.  If there is a user in your group that isn't particularly tech savy, they would make a good candidate to always act as a 'client' and avoid port forwarding.
