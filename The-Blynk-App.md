@@ -5,6 +5,50 @@ Note that although the Blynk app itself is free, in order to run the Blynk proje
 
 You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directly connected to it in order to use the Blynk app.
 
+### Update the Pi
+```
+sudo apt update
+sudo apt upgrade
+```
+
+### Install Dependencies
+The following dependencies must be installed:
+```
+sudo apt-get install git wiringpi libecasoundc-dev
+```
+
+### Get the Raspberry Jam Source Code
+First, move the existing installation:
+```
+mv raspberry-jam raspberry-jam-old
+```
+
+Then, clone the repo:
+```
+git clone https://github.com/rbultman/raspberry-jam
+```
+
+Or, use wget:
+```
+wget https://github.com/rbultman/raspberry-jam/archive/develop.zip
+unzip develop.zip
+mv raspberry-jam-develop raspberry-jam
+```
+
+### Building
+To build the application:
+```
+cd blynk-library/linux/
+make clean all target=raspberry
+```
+
+If the build completes successfully, you will see the blynk binary.
+
+
+***
+
+# Deprecated Below...
+
 ### Installing the Blynk Library
 First, install the Blynk library on the pi. This can be done either using git or wget on the pi.
 
