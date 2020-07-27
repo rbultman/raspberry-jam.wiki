@@ -38,8 +38,14 @@ mv raspberry-jam-develop raspberry-jam
 ### Building
 To build the application:
 ```
-cd blynk-library/linux/
-make clean all target=raspberry
+cd raspberry-jam/blynk-app
+make
+```
+
+You can do a clean build with the following:
+```
+make clean
+make
 ```
 
 If the build completes successfully, you will see the blynk binary.
