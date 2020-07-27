@@ -25,11 +25,13 @@ mv raspberry-jam raspberry-jam-old
 
 Then, clone the repo:
 ```
+hash -r
 git clone https://github.com/rbultman/raspberry-jam
 ```
 
 And then:
 ```
+cd raspberry-jam
 git submodule update --init --recursive
 ```
 
