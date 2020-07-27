@@ -1,10 +1,14 @@
-### Wiki Pages
+### Raspberry Jam
 1. **[Quick Start Guide](https://github.com/rbultman/raspberry-jam/wiki/Quick-Start-Guide)**
 2. **[Overview](https://github.com/rbultman/raspberry-jam/wiki/Overview)**
-3. **[Sound Cards](https://github.com/rbultman/raspberry-jam/wiki/I2S-Raspberry-Pi-Soundcards-with-both-Input-and-Output)**
-4. **[Make It Usable](https://github.com/rbultman/raspberry-jam/wiki/Making-It-Usable)**
-5. **[Phone Home](https://github.com/rbultman/raspberry-jam/wiki/Phone-Home)**
-6. **[Latency](https://github.com/rbultman/raspberry-jam/wiki/Multipoint-Links-to-Reduce-Latency)**
+
+***
+
+### Details
+1. **[Sound Cards](https://github.com/rbultman/raspberry-jam/wiki/I2S-Raspberry-Pi-Soundcards-with-both-Input-and-Output)**
+2. **[Make It Usable](https://github.com/rbultman/raspberry-jam/wiki/Making-It-Usable)**
+3. **[Phone Home](https://github.com/rbultman/raspberry-jam/wiki/Phone-Home)**
+4. **[Latency](https://github.com/rbultman/raspberry-jam/wiki/Multipoint-Links-to-Reduce-Latency)**
 
 ***
 
