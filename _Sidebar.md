@@ -1,1 +1,1 @@
-[Quick Start Guide](https://github.com/rbultman/raspberry-jam/wiki/Quick-Start-Guide)
+**[Quick Start Guide](https://github.com/rbultman/raspberry-jam/wiki/Quick-Start-Guide)**
