@@ -11,3 +11,4 @@
 ### Development
 1. **[Starting from Scratch](https://github.com/rbultman/raspberry-jam/wiki/Starting-From-Scratch)**
 2. **[The Blynk App](https://github.com/rbultman/raspberry-jam/wiki/The-Blynk-App)**
+3. **[Pi Image Notes](https://github.com/rbultman/raspberry-jam/wiki/Custom-Pi-Image-Notes)**
