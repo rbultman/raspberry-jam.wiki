@@ -3,7 +3,7 @@ This program runs on a Raspberry Pi and can be used to control a jam session via
 
 Note that although the Blynk app itself is free, in order to run the Blynk project you will need to spend around $6.  Blynk uses the concept of "energy".  You get a certain amount of energy for free when you download the app.  Each UI element that you add to you project uses up a certain amount of this energy.  As the UI that you create for your project gets more complex, you will use up your free energy and will need to buy more.  The additional energy needed to run the Blynk project will cost around $6.
 
-You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directly connected to it in order to use the Blynk app.
+You will either need to use ssh to connect to your headless pi or use a keyboard and monitor directly connected to it in order to build the Blynk app.
 
 ### Update the Pi
 ```
