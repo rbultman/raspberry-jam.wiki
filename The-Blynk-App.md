@@ -28,11 +28,9 @@ Then, clone the repo:
 git clone https://github.com/rbultman/raspberry-jam
 ```
 
-Or, use wget:
+And then:
 ```
-wget https://github.com/rbultman/raspberry-jam/archive/develop.zip
-unzip develop.zip
-mv raspberry-jam-develop raspberry-jam
+git submodule update --init --recursive
 ```
 
 ### Building
