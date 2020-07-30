@@ -38,7 +38,7 @@ git submodule update --init --recursive
 ### Building
 To build the application:
 ```
-cd raspberry-jam/blynk-app
+cd blynk-app
 make
 ```
 
