@@ -10,7 +10,7 @@ You will either need to use ssh to connect to your headless pi or use a keyboard
 sudo apt update
 sudo apt upgrade
 ```
-
+This will take some time, may as well get up and stretch!
 ### Install Dependencies
 The following dependencies must be installed:
 ```
