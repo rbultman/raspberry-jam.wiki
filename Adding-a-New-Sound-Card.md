@@ -12,11 +12,16 @@ Any products listed in this guide were used because the author owns them or they
 are common.  The Raspberry Jam project and it's creators have no relationship 
 with any suppliers of anything.
 
-### Finding the Overlay
+### Identifying the Overlay
 Device tree overlays, or just overlays, are used in the Raspberry Pi to, among 
 other things, provide support for hardware.  The Raspberry Jam image is based
 on Raspbian Lite and already includes underlying support for many sound cards.  
 
+In most cases, the manufacturer of your card will tell you what overlay to use
+in order to support their card.  In the case that they don't, read the next
+section to try to find one.
+
+### Finding the Overlay
 In order to find the overlay for your sound card, you need to look for it's name
 in the `/boot/overlays` directory on your pi.  There are lots of overlays there,
 so finding it can be daunting.  If you `ls` the directory, you will notice that
