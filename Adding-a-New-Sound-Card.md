@@ -62,7 +62,12 @@ sound card.
 TBD
 
 ### Figuring Out the Alsa Mixer commands
-TBD
+Each card can have a unique set of controls in alsa.  Some of these controls need to be initialized properly in order to pass audio (a mute control for example), and some controlled dynamically by the UI (all cards likely have an overall volume control).  To see all of the controls for your card visually, you can run alsamixer.  For a list of controls, run amixer.
+
+In order to add a card, a sound card definition file needs to be created that initializes the card correctly and maps the UI controls to alsa controls.
+
+The controls in the current UI intended to control the card are 'Input Level', 'Output Level', 'Input Select' (mic/line) and 'Mic Gain Boost'.  All of those controls may not apply to all cards.  In the future the UI may dynamically update to only show controls applicable to your card, but for now the same controls appear for all cards.
+
 
 ### Creating a Sound Card Definition File
 TBD
