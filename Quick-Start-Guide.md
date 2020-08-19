@@ -67,9 +67,8 @@ These instructions are limited to the quickest/simplest way to get started with 
 * Decide with your peer who will be the 'server' and who will be the 'client', set the Role button for Connection 0 accordingly.
 * At the bottom of the screen, use the Input Select box to select whether you are using the Mic or Line input on the soundcard for your audio source.
 * With the connection all setup, both peers can press the Start button for Connection 0.
-* When the connection is established you should hear audio from your peer.  If you do not, verify that the Input and Output level sliders are set appropriately.  If you are using stereo headphones connected directly to your soundcard you will initially hear your peer in only the left channel.
+* When the connection is established you should hear audio from your peer.  If you do not, verify that the Input and Output level sliders are set appropriately.  
 * Once both peers can hear one another, you may need to adjust the Latency setting.  It can be lowered to reduce latency, which may introduce audio artifacts, or increased to reduce audio artifacts.  Each peer can adjust Latency independently to achieve the desired Latency/Audio quality.
-* Once the quality is good, each peer can press the Audio Route button, this will enable the gain control for each of the 3 peers, route the audio to both stereo channels on the soundcard, and allow you to hear your own local audio and control the level with the Monitor Gain slider.
 * Adjust the levels of yourself and your peer(s) to comfortable levels
 * If you are using the Mic input of the soundcard you can also adjust the Mic gain switch at the bottom of the page to aid in achieving the desired levels 
 * Jam away!
@@ -80,7 +79,7 @@ These instructions are limited to the quickest/simplest way to get started with 
 * If you need to disconnect from a peer, you can do so by pressing and holding the Start/Restart button
 * Re-selecting the sample rate will re-start Jack, which may help in some troubleshooting situations
 * Latency can be adjusted at any point during a session, and will restart the connection
-* Whenever a connection is restarted, the Audio Route button will need to be toggled again to re-establish the audio routing.
+* In order to measure the latency of a connection, the client should press the 'Test' button to enable a loopback to the Server.  The Server participant can then press test and should get a result of the latency of the connection displayed in the edit boxes.  When the test is complete the client can press 'Test' again to disable the loopback.
 
 <img src="https://github.com/rbultman/raspberry-jam/blob/develop/documentation/Screenshot_20200709-072933_Blynk.jpg" width="480">
 
