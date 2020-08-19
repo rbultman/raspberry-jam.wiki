@@ -2,7 +2,7 @@
 
 Raspberry Jam is a Raspberry Pi SD card image optimized for running JackTrip for realtime music collaboration on the internet.
 
-Raspberry is preconfigured with the following software:
+Raspberry Jam is preconfigured with the following software:
 
 * Raspbian with the real-time kernel
 * Jackd2
